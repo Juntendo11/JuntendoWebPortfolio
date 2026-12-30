@@ -1,1 +1,28 @@
-images/IVE intern/Trailer.mp4
+# Local design files and release copies
+/source/
+/dist/
+*.blend1
+Thumbs.db
+.DS_Store
+node_modules/
+
+# Source media and studies outside the published selection
+/images/IVE intern/Trailer.mp4
+/assets/ECL intern/
+/assets/IVE intern/
+/assets/Liberty Neurotech/
+/assets/VR/*.mp4
+/assets/Rocket/
+/assets/img/ive-charles-bonnet.jpg
+/assets/img/poster-tank.jpg
+/assets/posters/doodlejump.webp
+/assets/posters/hand-tracking.webp
+/assets/video/doodlejump.mp4
+
+# The web viewer uses an indexed copy of the original STL geometry
+/assets/VR3DModels/*.stl
+/assets/renders/assembled.webp
+/assets/renders/cover.webp
+/assets/renders/halo.webp
+/assets/renders/optics.webp
+/assets/renders/pcb.webp

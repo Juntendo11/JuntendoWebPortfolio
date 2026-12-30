@@ -1,293 +1,207 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Juichi Nishimura - Electrical Engineering & VR/XR Specialist Portfolio">
-    <title>Juichi Nishimura | XR & Electrical Engineer Portfolio</title>
-    
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
-    
-    <link rel="stylesheet" href="styles.css">
-    
-    <!-- Boxicons for Social Icons -->
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Juichi Nishimura — Electrical Engineering &amp; 3DCG / VR</title>
+  <meta name="description" content="Juichi Nishimura’s hardware and virtual reality portfolio. Explore a homemade VR headset, motion capture gloves, real-time graphics and 3D art.">
+  <meta name="theme-color" content="#101114">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" href="assets/ui/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="projects.js" defer></script>
+  <script src="site.js" defer></script>
+  <script src="assets/VR3DModels/meshes.js" defer></script>
+  <script src="assets/VR3DModels/hardware.js" defer></script>
+  <script src="assets/ui/headset.js" defer></script>
 </head>
 <body>
-
-    <nav class="navbar">
-        <a href="#" class="logo">Juntendo</a>
-        <ul class="nav-links">
-            <li><a href="#hero">Home</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#projects">Projects & Art</a></li>
-        </ul>
-    </nav>
-
-    <div class="blob-bg"></div>
-
-    <section id="hero" class="hero">
-        <div class="hero-content">
-            <h2 class="greeting fade-in">Hello, I'm</h2>
-            <h1 class="name fade-in">Juichi Nishimura</h1>
-            <p class="title fade-in">Electrical Engineering & VR/XR Specialist</p>
-            <div class="social-links fade-in">
-                <a href="https://www.linkedin.com/in/juichi-nishimura-643b48253/" target="_blank" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
-                <a href="https://github.com/Juntendo11" target="_blank" aria-label="GitHub"><i class='bx bxl-github'></i></a>
-                <a href="https://www.youtube.com/@juntendo6104" target="_blank" aria-label="YouTube"><i class='bx bxl-youtube'></i></a>
-            </div>
-            <a href="#experience" class="btn primary-btn fade-in">View My Work</a>
-        </div>
-        <div class="hero-image fade-in">
-            <div class="img-glow"></div>
-            <img src="juntendoLogo.jpg" alt="Juntendo Logo" class="mascot" style="border-radius: 50%;">
-        </div>
-    </section>
-
-    <section id="skills" class="skills-section">
-        <h2 class="section-title">My <span>Skills</span></h2>
-        <div class="skills-grid">
-            <div class="skill-card">
-                <i class='bx bx-chip'></i>
-                <h3>Electronics</h3>
-            </div>
-            <div class="skill-card">
-                <i class='bx bxl-unity'></i>
-                <h3>Unity</h3>
-            </div>
-            <div class="skill-card">
-                <i class='bx bxl-blender'></i>
-                <h3>Blender</h3>
-            </div>
-            <div class="skill-card">
-                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 128 128" style="margin-bottom:1rem;">
-                    <path fill="var(--accent-primary)" d="M117.5 33.5l-51-29.4c-1.5-.9-3.5-.9-5 0l-51 29.4c-1.5.9-2.5 2.6-2.5 4.3v58.8c0 1.7 1 3.4 2.5 4.3l51 29.4c1.5.9 3.5.9 5 0l51-29.4c1.5-.9 2.5-2.6 2.5-4.3V37.8c0-1.7-1-3.4-2.5-4.3z"/>
-                    <path fill="var(--bg-color)" d="M85.3 76.1c-2.3 8.3-9.5 14.2-18.4 14.8-11.4.8-21.7-6.9-24-18.1-1.8-8.8 1.9-17.7 8.9-22.9 6-4.5 13.5-5.6 20.4-3 5.4 2 9.5 6.4 11.5 11.8l17-5.5C95.9 41.2 82 32.7 66.4 33c-18.5.4-34.6 14.4-36.8 32.8-2.6 21 13.9 39.5 34.9 39.8 14.9.2 28.5-8.5 35.1-22l-14.3-7.5z"/>
-                </svg>
-                <h3>C/C#</h3>
-            </div>
-            <div class="skill-card">
-                <i class='bx bxl-python'></i>
-                <h3>Python</h3>
-            </div>
-        </div>
-    </section>
-
-    <section id="experience" class="experience-section">
-        <h2 class="section-title">Professional <span>Experience</span></h2>
-        <div class="timeline">
-            <!-- IVE -->
-            <div class="timeline-item glass-card">
-                <div class="timeline-content">
-                    <div class="timeline-header">
-                        <h3>Australian Research Centre for Interactive and Virtual Environments (IVE)</h3>
-                        <span class="role">Intern</span>
-                    </div>
-                    <p>Creating a production-ready XR experience that simulates Age-Related Macular Degeneration (AMD) through interactives and immersive storytelling.</p>
-                    <div class="exp-images">
-                        <video autoplay loop muted playsinline class="exp-video">
-                            <source src="images/IVE intern/Trailercomp.mp4" type="video/mp4">
-                        </video>
-                        <img src="images/IVE intern/CharlesBonnet.PNG" alt="Charles Bonnet" loading="lazy">
-                        <img src="images/IVE intern/tunnelVision.jpg" alt="Tunnel Vision" loading="lazy">
-                        <img src="images/IVE intern/UnityDevelopment.PNG" alt="Unity Dev" loading="lazy">
-                    </div>
-                </div>
-            </div>
-
-            <!-- ECL -->
-            <div class="timeline-item glass-card">
-                <div class="timeline-content">
-                    <div class="timeline-header">
-                        <h3>Empathic Computing Lab</h3>
-                        <span class="role">Internship</span>
-                    </div>
-                    <p>Developing XR system that visualizes human emotional and physical states in real time using AI-driven body tracking and immersive particle effects.</p>
-                    <div class="exp-images">
-                        <img src="images/ECL intern/FinalDemo.gif" alt="ECL Final Demo" loading="lazy">
-                    </div>
-                </div>
-            </div>
-
-            <!-- Liberty Neurotech -->
-            <div class="timeline-item glass-card">
-                <div class="timeline-content">
-                    <div class="timeline-header">
-                        <h3>Liberty Neurotech</h3>
-                    </div>
-                    <p>Designed concept product design for neurotech helmet that detects user's fatigue. Developing VR simulations to evaluate fatigue-induced changes in attention and awareness.</p>
-                    <div class="exp-images">
-                        <img src="images/Liberty Neurotech/heightsim.mp4" alt="Height sim" loading="lazy" style="display:none;"> <!-- We will use a video tag for mp4 later if needed, but for now we skip or use video -->
-                        <video autoplay loop muted playsinline class="exp-video">
-                            <source src="images/Liberty Neurotech/heightsim.mp4" type="video/mp4">
-                        </video>
-                        <img src="images/Liberty Neurotech/explosion.jpg" alt="Explosion" loading="lazy">
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="projects" class="projects-section">
-        <h2 class="section-title">Projects & <span>3D Art</span></h2>
-        
-        <div class="projects-grid">
-            <!-- Electronics Project -->
-            <div class="project-card glass-card">
-                <div class="project-img-wrapper">
-                    <img src="images/Electronics/MogloveTraining.gif" alt="Moglove" class="project-img">
-                </div>
-                <div class="project-info">
-                    <span class="category">Electronics / ML</span>
-                    <h3>Moglove</h3>
-                    <p>ESP32 based Mocap Glove with Machine Learning. Machine trained model recognizes gestures and enhances expressions.</p>
-                </div>
-            </div>
-            
-            <div class="project-card glass-card">
-                <div class="project-img-wrapper">
-                    <img src="images/Electronics/tesla coil.gif" alt="Tesla Coil" class="project-img">
-                </div>
-                <div class="project-info">
-                    <span class="category">Electronics</span>
-                    <h3>Tesla Coil</h3>
-                    <p>Custom built hardware showcasing high voltage electronics.</p>
-                </div>
-            </div>
-
-            <!-- Thesis -->
-            <div class="project-card glass-card">
-                <div class="project-img-wrapper">
-                    <img src="images/Thesis/Hand tracking in VR for stroke rehab.png" alt="VR Stroke Rehab" class="project-img">
-                </div>
-                <div class="project-info">
-                    <span class="category">Thesis / VR</span>
-                    <h3>VR Hand Tracking for Stroke Rehab</h3>
-                    <p>Quest 3 hand tracking for stroke patients. Combines Quest 3 and Leap motion tracking, utilizing PCA and machine trained gesture recognition.</p>
-                </div>
-            </div>
-
-            <!-- Software / Graphics -->
-            <div class="project-card glass-card">
-                <div class="project-img-wrapper">
-                    <img src="images/3DCG/doodlejump.gif" alt="Doodle Jump 3D" class="project-img">
-                </div>
-                <div class="project-info">
-                    <span class="category">Game Engine / OpenGL</span>
-                    <h3>Doodle Jump in 3D</h3>
-                    <p>Toon style modelling and shading techniques. Game engine and algorithms from scratch in OpenGL with dynamic camera controls.</p>
-                </div>
-            </div>
-
-            <div class="project-card glass-card">
-                <div class="project-img-wrapper">
-                    <img src="images/3DCG/phongOpengl.gif" alt="OpenGL 3D Engine" class="project-img">
-                </div>
-                <div class="project-info">
-                    <span class="category">Graphics Programming</span>
-                    <h3>OpenGL 3D Engine</h3>
-                    <p>Ambient, diffuse, specular lighting using GLSL shader (Phong lighting).</p>
-                </div>
-            </div>
-
-            <div class="project-card glass-card">
-                <div class="project-img-wrapper">
-                    <img src="images/3DCG/terminal 3d.gif" alt="Terminal 3D Viewer" class="project-img">
-                </div>
-                <div class="project-info">
-                    <span class="category">Software</span>
-                    <h3>Terminal 3D Viewer</h3>
-                    <p>Terminal based OpenGL 3D model viewer.</p>
-                </div>
-            </div>
-            
-            <!-- 3D Art -->
-            <div class="project-card glass-card">
-                <div class="project-img-wrapper">
-                    <img src="images/3DModels/hakuComm.PNG" alt="Haku" class="project-img">
-                </div>
-                <div class="project-info">
-                    <span class="category">3D Character Design</span>
-                    <h3>Haku</h3>
-                    <p>Vocaloid Haku inspired character design.</p>
-                </div>
-            </div>
-
-            <div class="project-card glass-card">
-                <div class="project-img-wrapper">
-                    <img src="images/3DModels/chiyomomo.gif" alt="Chiyoda Momo" class="project-img">
-                </div>
-                <div class="project-info">
-                    <span class="category">3D Modeling</span>
-                    <h3>Chiyoda Momo (Machikado Mazoku)</h3>
-                    <p>Modelled in Blender, Substance Painter, and rendered in MMD.</p>
-                </div>
-            </div>
-
-            <div class="project-card glass-card">
-                <div class="project-img-wrapper">
-                    <img src="images/3DModels/Linie.png" alt="Linie" class="project-img">
-                </div>
-                <div class="project-info">
-                    <span class="category">3D Anime Shading</span>
-                    <h3>Linie (Sousou no Frieren)</h3>
-                    <p>Anime-shaded Linie. Modelled in Blender, Substance Painter, and composited in Shoost.</p>
-                </div>
-            </div>
-            
-             <div class="project-card glass-card">
-                <div class="project-img-wrapper">
-                    <img src="images/3DModels/cheerlyPink.PNG" alt="CheerlyPink" class="project-img">
-                </div>
-                <div class="project-info">
-                    <span class="category">3D Sculpting</span>
-                    <h3>CheerlyPink</h3>
-                    <p>3D resin print ready sculpt. Sculpted in ZBrush and Blender.</p>
-                </div>
-            </div>
-
-            <div class="project-card glass-card">
-                <div class="project-img-wrapper">
-                    <img src="images/3DScene/egyptian bedroom.png" alt="Egyptian Bedroom" class="project-img">
-                </div>
-                <div class="project-info">
-                    <span class="category">Environment Modeling</span>
-                    <h3>Egyptian Bedroom (Commissioned)</h3>
-                    <p>Modelled photorealistic egyptian bedroom. From Layout plan, AI concept to Environment modelling.</p>
-                </div>
-            </div>
-
-            <div class="project-card glass-card">
-                <div class="project-img-wrapper">
-                    <img src="images/3DScene/MocapStudio.png" alt="Mocap Studio" class="project-img">
-                </div>
-                <div class="project-info">
-                    <span class="category">Game-Ready Environment</span>
-                    <h3>Mocap Studio</h3>
-                    <p>Game-ready environment model. Modelled in Blender and textured with Substance.</p>
-                </div>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- Modal for large content -->
-    <div id="content-modal" class="modal">
-        <span class="close-modal">&times;</span>
-        <div class="modal-content">
-            <div id="modal-media-container"></div>
-            <div id="modal-text-container"></div>
-        </div>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path d="M7 5.1v13.8L18.6 12Z" fill="currentColor" stroke-linejoin="round"/></symbol>
+    <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .6a11.7 11.7 0 0 0-3.7 22.8c.6.1.8-.2.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1a2.5 2.5 0 0 1 .8-1.6c-2.7-.3-5.4-1.3-5.4-5.8 0-1.3.4-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.2 0 4.5-2.8 5.5-5.4 5.8.4.4.8 1.1.8 2.2v3.2c0 .4.2.7.8.6A11.7 11.7 0 0 0 12 .6Z"/></symbol>
+    <symbol id="cube" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7zm0 20V12L3 7m9 5 9-5"/></symbol>
+    <symbol id="layers" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7zm-10 10 10 5 10-5M2 17l10 5 10-5"/></symbol>
+    <symbol id="bolt" viewBox="0 0 24 24"><path d="M14 2 4 14h7l-1 8 10-12h-7z"/></symbol>
+    <symbol id="goggles" viewBox="0 0 24 24"><path d="M5 6h14q2.3 0 2.6 2.4l.6 6.1c.3 3.9-2.7 4.9-5.6 3.2L14 16a4 4 0 0 0-4 0l-2.6 1.7c-2.9 1.7-5.9.7-5.6-3.2l.6-6.1Q2.7 6 5 6Z"/><path d="M6 11h1m10 0h1"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+    <symbol id="menu" viewBox="0 0 24 24"><path d="M2 8h20M2 16h20"/></symbol>
+  </svg>
+  <a class="skip" href="#projects">Skip to projects</a>
+  <header class="header">
+    <div class="container bar">
+      <a class="brand" href="#home" aria-label="Juntendo home">
+        <img src="assets/ui/mark.svg" width="38" height="26" alt="">Juntendo
+      </a>
+      <nav aria-label="Main" id="nav">
+        <a href="#home" aria-current="location">Home</a>
+        <a href="#experience">Experience</a>
+        <a href="#vr">VR</a>
+        <a href="#cg">CG</a>
+        <a href="#electronics">Electronics</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="actions">
+        <a class="github" href="https://github.com/Juntendo11" target="_blank" rel="noopener">
+          <svg aria-hidden="true"><use href="#github"/></svg>GitHub<svg aria-hidden="true" class="external"><use href="#external"/></svg>
+        </a>
+        <button class="menu" aria-label="Open navigation" aria-expanded="false" aria-controls="nav">
+          <svg aria-hidden="true"><use href="#menu"/></svg>
+        </button>
+      </div>
     </div>
-
-    <footer>
-        <p>© 2026 Juichi Nishimura. All Rights Reserved.</p>
-    </footer>
-
-    <script src="script.js"></script>
+  </header>
+  <main>
+    <section id="home" class="hero" aria-labelledby="name">
+      <div class="container intro">
+        <div class="bio">
+          <div>
+            <div class="eyebrow mono"><span></span>Portfolio &nbsp;/&nbsp; 2026</div>
+            <h1 id="name">Juichi Nishimura<span>.</span></h1>
+            <p class="discipline">Electrical Engineering <b>×</b> 3DCG / VR</p>
+          </div>
+          <div>
+            <p class="summary">I build custom electronics, motion tracking systems, and immersive 3D experiences.</p>
+            <div class="hero-links">
+              <a href="#projects" class="primary">View projects <svg class="down" aria-hidden="true"><use href="#arrow"/></svg></a>
+              <button id="showreel"><span><svg aria-hidden="true"><use href="#play"/></svg></span>Play showreel</button>
+            </div>
+          </div>
+        </div>
+        <figure class="viewer" aria-labelledby="viewer-title">
+          <figcaption class="caption" id="viewer-title"><span class="mono">Fig. 01</span>DIY VR Headset</figcaption>
+          <div class="plot">
+            <div class="shadow"></div>
+            <span class="cross tl"></span><span class="cross tr"></span><span class="cross bl"></span><span class="cross br"></span>
+            <div class="model" role="img" aria-label="Exploded view of the 3B VR headset with electronics and optics">
+              <img src="assets/renders/3b-exploded.webp" class="exploded" alt="" fetchpriority="high" draggable="false" width="2160" height="1440">
+              <img src="assets/renders/3b-assembled.webp" class="complete" alt="" draggable="false" width="2160" height="1440">
+            </div>
+            <canvas id="headset" hidden aria-label="Rotate 3B headset" aria-describedby="rotation-help"></canvas>
+            <span class="sr" id="rotation-help">Drag or use the arrow keys to rotate. Press Home to reset the view. Select a component or open Parts to inspect the face tracker, face plate, electronics and optics.</span>
+            <svg class="callout" aria-hidden="true" viewBox="0 0 1080 720">
+              <path d="M97 136H346L456 246"/>
+              <circle cx="456" cy="246" r="7"/>
+            </svg>
+            <div class="rotate-tip" hidden>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 16c-4.6-.4-8-2.1-8-4.4C2 9 6.5 7 12 7s10 2 10 4.6c0 1.7-1.9 3-4.8 3.9M7 13l3.5 3L7 19"/></svg>
+              Drag to rotate
+            </div>
+            <button class="reset-view" hidden>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4v6h6M3 10a9 9 0 1 1 1.8 8"/></svg>
+              Reset view
+            </button>
+            <button class="parts-button" hidden aria-haspopup="dialog" aria-controls="inspector" title="Inspect headset parts">
+              <svg aria-hidden="true"><use href="#layers"/></svg>Parts
+            </button>
+            <button class="assembly" title="Switch between assembled and exploded views">
+              <svg aria-hidden="true"><use href="#cube"/></svg><span>Assemble</span>
+            </button>
+          </div>
+        </figure>
+      </div>
+    </section>
+    <section id="experience" class="experience" aria-labelledby="experience-title">
+      <div class="container">
+        <h2 id="experience-title">Professional experience</h2>
+        <div id="internships"></div>
+      </div>
+    </section>
+    <div id="projects" class="container">
+      <section class="gallery" id="vr" aria-labelledby="vr-title">
+        <h2 id="vr-title"><svg aria-hidden="true"><use href="#goggles"/></svg>VR projects</h2>
+        <div class="project-grid" id="vr-grid"></div>
+      </section>
+      <section class="gallery" id="cg" aria-labelledby="cg-title">
+        <h2 id="cg-title"><svg aria-hidden="true"><use href="#cube"/></svg>CG projects</h2>
+        <div class="project-grid" id="cg-grid"></div>
+      </section>
+      <section class="gallery" id="electronics" aria-labelledby="electronics-title">
+        <h2 id="electronics-title"><svg aria-hidden="true"><use href="#bolt"/></svg>Electronics projects</h2>
+        <div class="project-grid" id="electronics-grid"></div>
+      </section>
+      <noscript><p>Explore my <a href="https://github.com/Juntendo11/3BVRHeadset">DIY headset</a> and <a href="assets/video/showreel.mp4">watch the showreel</a>. Enable JavaScript to browse the interactive gallery.</p></noscript>
+    </div>
+    <section id="about" class="about" aria-labelledby="about-title">
+      <div class="container split">
+        <div>
+          <h2 id="about-title">About me</h2>
+          <p>I’m Juichi, also known as Juntendo. I work on both sides of a VR headset. I build electronics that track how people move and design the virtual spaces they move through.</p>
+          <p>Outside the lab, I model characters, write shaders, and experiment with real-time rendering.</p>
+        </div>
+        <div>
+          <h3 class="mono">Tools &amp; technologies</h3>
+          <ul class="tools">
+            <li>ESP32</li><li>Unity</li><li>Blender</li><li>OpenGL</li><li>C / C#</li><li>Python</li><li>Substance Painter</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer id="contact">
+    <div class="container">
+      <div class="contact-row">
+        <div>
+          <h2>Get in touch<span>.</span></h2>
+          <div class="links">
+            <a href="https://www.linkedin.com/in/juichi-nishimura-643b48253/" target="_blank" rel="noopener">LinkedIn <svg aria-hidden="true"><use href="#external"/></svg></a>
+            <a href="https://github.com/Juntendo11" target="_blank" rel="noopener">GitHub <svg aria-hidden="true"><use href="#external"/></svg></a>
+            <a href="https://www.youtube.com/@juntendo6104" target="_blank" rel="noopener">YouTube <svg aria-hidden="true"><use href="#external"/></svg></a>
+          </div>
+        </div>
+        <img src="assets/img/mascot.png" alt="" loading="lazy" width="89" height="240">
+      </div>
+      <div class="bottom">
+        <small>© 2026 Juichi Nishimura</small>
+        <a href="#home">Back to top <svg class="up" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+    </div>
+  </footer>
+  <dialog id="detail" aria-labelledby="detail-title">
+    <div class="dialog-head">
+      <span class="mono" id="detail-label"></span>
+      <button id="media-toggle" hidden></button>
+      <button class="close" aria-label="Close" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button>
+    </div>
+    <div id="media"></div>
+    <div class="detail-body">
+      <h2 id="detail-title"></h2>
+      <p id="description"></p>
+      <div class="detail-actions">
+        <a id="source" rel="noopener" target="_blank">Project on GitHub <svg aria-hidden="true"><use href="#external"/></svg></a>
+      <button id="next"><span>Next project</span><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+      </div>
+    </div>
+  </dialog>
+  <dialog id="inspector" aria-labelledby="inspector-title">
+    <div class="dialog-head">
+      <h2 id="inspector-title"><img src="assets/ui/mark.svg" width="27" height="19" alt="">DIY VR Headset parts</h2>
+      <button class="close" aria-label="Close parts viewer" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button>
+    </div>
+    <div class="inspector-layout">
+      <div id="part-list" role="group" aria-label="Headset components"></div>
+      <div class="part-focus">
+        <div class="part-stage">
+          <div id="part-preview"></div>
+          <div class="part-bar">
+            <button id="part-reset" title="Reset angle" aria-label="Reset angle">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4v6h6M3 10a9 9 0 1 1 1.8 8"/></svg>
+            </button>
+            <div class="part-modes" role="group" aria-label="View">
+              <button id="single" aria-pressed="true">Close-up</button>
+              <button id="location" aria-pressed="false">In headset</button>
+            </div>
+          </div>
+        </div>
+        <div class="part-text" aria-live="polite">
+          <h3></h3>
+          <p></p>
+        </div>
+      </div>
+    </div>
+  </dialog>
 </body>
 </html>
